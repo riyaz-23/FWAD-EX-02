@@ -32,6 +32,8 @@ Execute Django admin using localhost and create details for 10 entries
 PROGRAM:
 
 OUTPUT:
+<img width="1912" height="1008" alt="Output exp-2" src="https://github.com/user-attachments/assets/124446f3-97bf-4197-b723-05787277ba02" />
+
 
 RESULT
 
